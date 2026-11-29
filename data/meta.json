@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T16:04:41.684428+00:00",
+  "generated_at": "2026-11-29T00:20:07.944618+00:00",
   "products": [
     {
       "id": "NG",
@@ -362,8 +362,8 @@
       "source": "orlen_scrape",
       "series": "PB95",
       "first_date": "2026-08-08",
-      "last_date": "2026-11-28",
-      "n_observations": 113
+      "last_date": "2026-11-29",
+      "n_observations": 114
     },
     {
       "id": "PL_ORLEN_PB98",
@@ -376,8 +376,8 @@
       "source": "orlen_scrape",
       "series": "PB98",
       "first_date": "2026-08-08",
-      "last_date": "2026-11-28",
-      "n_observations": 109
+      "last_date": "2026-11-29",
+      "n_observations": 110
     },
     {
       "id": "PL_ORLEN_ON",
@@ -390,8 +390,8 @@
       "source": "orlen_scrape",
       "series": "ON",
       "first_date": "2026-08-08",
-      "last_date": "2026-11-28",
-      "n_observations": 99
+      "last_date": "2026-11-29",
+      "n_observations": 100
     },
     {
       "id": "PL_ORLEN_EKOTERM",
@@ -404,8 +404,8 @@
       "source": "orlen_scrape",
       "series": "ON_EKOTERM",
       "first_date": "2026-08-09",
-      "last_date": "2026-11-28",
-      "n_observations": 112
+      "last_date": "2026-11-29",
+      "n_observations": 113
     },
     {
       "id": "FR_PB95_WOB",
@@ -684,8 +684,8 @@
       "source": "yahoo",
       "series": "BTC-USD",
       "first_date": "2014-09-17",
-      "last_date": "2026-11-28",
-      "n_observations": 4456
+      "last_date": "2026-11-29",
+      "n_observations": 4457
     },
     {
       "id": "US10Y",
