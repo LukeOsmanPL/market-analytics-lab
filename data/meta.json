@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T00:20:07.944618+00:00",
+  "generated_at": "2026-11-29T16:19:11.433295+00:00",
   "products": [
     {
       "id": "NG",
@@ -586,8 +586,8 @@
       "source": "yahoo",
       "series": "PLN=X",
       "first_date": "2003-12-01",
-      "last_date": "2026-11-27",
-      "n_observations": 5988
+      "last_date": "2026-11-29",
+      "n_observations": 5989
     },
     {
       "id": "FX_GBPUSD",
@@ -600,8 +600,8 @@
       "source": "yahoo",
       "series": "GBPUSD=X",
       "first_date": "2003-12-01",
-      "last_date": "2026-11-27",
-      "n_observations": 6000
+      "last_date": "2026-11-29",
+      "n_observations": 6001
     },
     {
       "id": "FX_USDJPY",
