@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T00:50:59.089156+00:00",
+  "generated_at": "2026-12-06T16:15:21.838578+00:00",
   "products": [
     {
       "id": "NG",
@@ -586,8 +586,8 @@
       "source": "yahoo",
       "series": "PLN=X",
       "first_date": "2003-12-01",
-      "last_date": "2026-12-04",
-      "n_observations": 5994
+      "last_date": "2026-12-06",
+      "n_observations": 5995
     },
     {
       "id": "FX_GBPUSD",
@@ -600,8 +600,8 @@
       "source": "yahoo",
       "series": "GBPUSD=X",
       "first_date": "2003-12-01",
-      "last_date": "2026-12-05",
-      "n_observations": 6007
+      "last_date": "2026-12-06",
+      "n_observations": 6008
     },
     {
       "id": "FX_USDJPY",
@@ -740,8 +740,8 @@
       "source": "ember",
       "series": "Poland",
       "first_date": "2015-01-01",
-      "last_date": "2026-12-04",
-      "n_observations": 4356
+      "last_date": "2026-12-05",
+      "n_observations": 4357
     },
     {
       "id": "DE_POWER",
@@ -754,8 +754,8 @@
       "source": "ember",
       "series": "Germany",
       "first_date": "2015-01-01",
-      "last_date": "2026-12-04",
-      "n_observations": 4356
+      "last_date": "2026-12-07",
+      "n_observations": 4359
     },
     {
       "id": "FR_POWER",
@@ -768,8 +768,8 @@
       "source": "ember",
       "series": "France",
       "first_date": "2015-01-01",
-      "last_date": "2026-12-04",
-      "n_observations": 4355
+      "last_date": "2026-12-05",
+      "n_observations": 4356
     },
     {
       "id": "ES_POWER",
@@ -782,8 +782,8 @@
       "source": "ember",
       "series": "Spain",
       "first_date": "2015-01-01",
-      "last_date": "2026-12-04",
-      "n_observations": 4356
+      "last_date": "2026-12-05",
+      "n_observations": 4357
     },
     {
       "id": "IT_POWER",
@@ -796,8 +796,8 @@
       "source": "ember",
       "series": "Italy",
       "first_date": "2015-01-01",
-      "last_date": "2026-12-04",
-      "n_observations": 4356
+      "last_date": "2026-12-05",
+      "n_observations": 4357
     },
     {
       "id": "CZ_POWER",
@@ -810,8 +810,8 @@
       "source": "ember",
       "series": "Czechia",
       "first_date": "2015-01-01",
-      "last_date": "2026-12-04",
-      "n_observations": 4356
+      "last_date": "2026-12-05",
+      "n_observations": 4357
     },
     {
       "id": "SK_POWER",
@@ -824,8 +824,8 @@
       "source": "ember",
       "series": "Slovakia",
       "first_date": "2015-01-01",
-      "last_date": "2026-12-04",
-      "n_observations": 4349
+      "last_date": "2026-12-05",
+      "n_observations": 4350
     },
     {
       "id": "HU_POWER",
@@ -838,8 +838,8 @@
       "source": "ember",
       "series": "Hungary",
       "first_date": "2015-01-01",
-      "last_date": "2026-12-04",
-      "n_observations": 4349
+      "last_date": "2026-12-05",
+      "n_observations": 4350
     },
     {
       "id": "NL_POWER",
@@ -852,8 +852,8 @@
       "source": "ember",
       "series": "Netherlands",
       "first_date": "2015-01-01",
-      "last_date": "2026-12-04",
-      "n_observations": 4349
+      "last_date": "2026-12-05",
+      "n_observations": 4350
     },
     {
       "id": "GB_POWER",
