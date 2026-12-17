@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T14:05:26.029460+00:00",
+  "generated_at": "2026-12-17T22:55:24.661236+00:00",
   "products": [
     {
       "id": "NG",
@@ -670,8 +670,8 @@
       "source": "yahoo",
       "series": "^GSPC",
       "first_date": "1995-01-03",
-      "last_date": "2026-12-16",
-      "n_observations": 8043
+      "last_date": "2026-12-17",
+      "n_observations": 8044
     },
     {
       "id": "BTC",
@@ -698,8 +698,8 @@
       "source": "fred",
       "series": "DGS10",
       "first_date": "1995-01-03",
-      "last_date": "2026-12-15",
-      "n_observations": 7994
+      "last_date": "2026-12-16",
+      "n_observations": 7995
     },
     {
       "id": "US2Y",
@@ -712,8 +712,8 @@
       "source": "fred",
       "series": "DGS2",
       "first_date": "1995-01-03",
-      "last_date": "2026-12-15",
-      "n_observations": 7994
+      "last_date": "2026-12-16",
+      "n_observations": 7995
     },
     {
       "id": "US10Y2Y",
@@ -726,8 +726,8 @@
       "source": "fred",
       "series": "T10Y2Y",
       "first_date": "1995-01-03",
-      "last_date": "2026-12-16",
-      "n_observations": 7995
+      "last_date": "2026-12-17",
+      "n_observations": 7996
     },
     {
       "id": "PL_POWER",
@@ -950,8 +950,8 @@
       "source": "yahoo",
       "series": "TTF=F",
       "first_date": "2017-10-23",
-      "last_date": "2026-12-16",
-      "n_observations": 2304
+      "last_date": "2026-12-17",
+      "n_observations": 2305
     },
     {
       "id": "EU_NG_MO",
@@ -964,8 +964,8 @@
       "source": "fred",
       "series": "PNGASEUUSDM",
       "first_date": "1995-01-01",
-      "last_date": "2026-10-01",
-      "n_observations": 382
+      "last_date": "2026-11-01",
+      "n_observations": 383
     },
     {
       "id": "COAL_AU",
@@ -978,8 +978,8 @@
       "source": "fred",
       "series": "PCOALAUUSDM",
       "first_date": "1995-01-01",
-      "last_date": "2026-10-01",
-      "n_observations": 382
+      "last_date": "2026-11-01",
+      "n_observations": 383
     },
     {
       "id": "LNG_JP",
@@ -992,8 +992,8 @@
       "source": "fred",
       "series": "PNGASJPUSDM",
       "first_date": "1995-01-01",
-      "last_date": "2026-10-01",
-      "n_observations": 382
+      "last_date": "2026-11-01",
+      "n_observations": 383
     },
     {
       "id": "COFFEE",
@@ -1076,8 +1076,8 @@
       "source": "yahoo",
       "series": "LE=F",
       "first_date": "2001-03-01",
-      "last_date": "2026-12-16",
-      "n_observations": 6466
+      "last_date": "2026-12-17",
+      "n_observations": 6467
     },
     {
       "id": "LEAN_HOGS",
@@ -1090,8 +1090,8 @@
       "source": "yahoo",
       "series": "HE=F",
       "first_date": "2000-12-15",
-      "last_date": "2026-12-16",
-      "n_observations": 6534
+      "last_date": "2026-12-17",
+      "n_observations": 6535
     }
   ],
   "failed": [
