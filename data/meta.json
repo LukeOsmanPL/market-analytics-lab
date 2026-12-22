@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T01:16:04.719088+00:00",
+  "generated_at": "2026-12-22T14:53:16.741599+00:00",
   "products": [
     {
       "id": "NG",
@@ -96,8 +96,8 @@
       "source": "yahoo",
       "series": "GC=F",
       "first_date": "2000-08-30",
-      "last_date": "2026-12-21",
-      "n_observations": 6611
+      "last_date": "2026-12-22",
+      "n_observations": 6612
     },
     {
       "id": "SILVER",
@@ -110,8 +110,8 @@
       "source": "yahoo",
       "series": "SI=F",
       "first_date": "2000-08-30",
-      "last_date": "2026-12-21",
-      "n_observations": 6612
+      "last_date": "2026-12-22",
+      "n_observations": 6613
     },
     {
       "id": "COPPER",
@@ -124,8 +124,8 @@
       "source": "yahoo",
       "series": "HG=F",
       "first_date": "2000-08-30",
-      "last_date": "2026-12-21",
-      "n_observations": 6615
+      "last_date": "2026-12-22",
+      "n_observations": 6616
     },
     {
       "id": "PLATINUM",
@@ -138,8 +138,8 @@
       "source": "yahoo",
       "series": "PL=F",
       "first_date": "1997-10-29",
-      "last_date": "2026-12-21",
-      "n_observations": 6638
+      "last_date": "2026-12-22",
+      "n_observations": 6639
     },
     {
       "id": "PALLADIUM",
@@ -152,8 +152,8 @@
       "source": "yahoo",
       "series": "PA=F",
       "first_date": "1998-09-28",
-      "last_date": "2026-12-21",
-      "n_observations": 6649
+      "last_date": "2026-12-22",
+      "n_observations": 6650
     },
     {
       "id": "CORN",
@@ -166,8 +166,8 @@
       "source": "yahoo",
       "series": "ZC=F",
       "first_date": "2000-07-17",
-      "last_date": "2026-12-21",
-      "n_observations": 6615
+      "last_date": "2026-12-22",
+      "n_observations": 6616
     },
     {
       "id": "WHEAT",
@@ -180,8 +180,8 @@
       "source": "yahoo",
       "series": "ZW=F",
       "first_date": "2000-07-17",
-      "last_date": "2026-12-21",
-      "n_observations": 6627
+      "last_date": "2026-12-22",
+      "n_observations": 6628
     },
     {
       "id": "WHEAT_KC",
@@ -194,8 +194,8 @@
       "source": "yahoo",
       "series": "KE=F",
       "first_date": "2000-09-21",
-      "last_date": "2026-12-21",
-      "n_observations": 6604
+      "last_date": "2026-12-22",
+      "n_observations": 6605
     },
     {
       "id": "SOYBEAN",
@@ -208,8 +208,8 @@
       "source": "yahoo",
       "series": "ZS=F",
       "first_date": "2000-09-15",
-      "last_date": "2026-12-21",
-      "n_observations": 6607
+      "last_date": "2026-12-22",
+      "n_observations": 6608
     },
     {
       "id": "SOYMEAL",
@@ -222,8 +222,8 @@
       "source": "yahoo",
       "series": "ZM=F",
       "first_date": "2000-05-15",
-      "last_date": "2026-12-21",
-      "n_observations": 6618
+      "last_date": "2026-12-22",
+      "n_observations": 6619
     },
     {
       "id": "SOYOIL",
@@ -236,8 +236,8 @@
       "source": "yahoo",
       "series": "ZL=F",
       "first_date": "2000-03-15",
-      "last_date": "2026-12-21",
-      "n_observations": 6657
+      "last_date": "2026-12-22",
+      "n_observations": 6658
     },
     {
       "id": "PL_PB95_WOB",
@@ -642,8 +642,8 @@
       "source": "yahoo",
       "series": "DX-Y.NYB",
       "first_date": "1995-01-02",
-      "last_date": "2026-12-21",
-      "n_observations": 8124
+      "last_date": "2026-12-22",
+      "n_observations": 8125
     },
     {
       "id": "VIX",
@@ -656,8 +656,8 @@
       "source": "yahoo",
       "series": "^VIX",
       "first_date": "1995-01-03",
-      "last_date": "2026-12-21",
-      "n_observations": 8049
+      "last_date": "2026-12-22",
+      "n_observations": 8050
     },
     {
       "id": "SPX",
@@ -670,8 +670,8 @@
       "source": "yahoo",
       "series": "^GSPC",
       "first_date": "1995-01-03",
-      "last_date": "2026-12-21",
-      "n_observations": 8046
+      "last_date": "2026-12-22",
+      "n_observations": 8047
     },
     {
       "id": "BTC",
@@ -740,8 +740,8 @@
       "source": "ember",
       "series": "Poland",
       "first_date": "2015-01-01",
-      "last_date": "2026-12-20",
-      "n_observations": 4372
+      "last_date": "2026-12-21",
+      "n_observations": 4373
     },
     {
       "id": "DE_POWER",
@@ -768,8 +768,8 @@
       "source": "ember",
       "series": "France",
       "first_date": "2015-01-01",
-      "last_date": "2026-12-20",
-      "n_observations": 4371
+      "last_date": "2026-12-21",
+      "n_observations": 4372
     },
     {
       "id": "ES_POWER",
@@ -782,8 +782,8 @@
       "source": "ember",
       "series": "Spain",
       "first_date": "2015-01-01",
-      "last_date": "2026-12-20",
-      "n_observations": 4372
+      "last_date": "2026-12-21",
+      "n_observations": 4373
     },
     {
       "id": "IT_POWER",
@@ -796,8 +796,8 @@
       "source": "ember",
       "series": "Italy",
       "first_date": "2015-01-01",
-      "last_date": "2026-12-20",
-      "n_observations": 4372
+      "last_date": "2026-12-21",
+      "n_observations": 4373
     },
     {
       "id": "CZ_POWER",
@@ -810,8 +810,8 @@
       "source": "ember",
       "series": "Czechia",
       "first_date": "2015-01-01",
-      "last_date": "2026-12-20",
-      "n_observations": 4372
+      "last_date": "2026-12-21",
+      "n_observations": 4373
     },
     {
       "id": "SK_POWER",
@@ -824,8 +824,8 @@
       "source": "ember",
       "series": "Slovakia",
       "first_date": "2015-01-01",
-      "last_date": "2026-12-20",
-      "n_observations": 4365
+      "last_date": "2026-12-21",
+      "n_observations": 4366
     },
     {
       "id": "HU_POWER",
@@ -838,8 +838,8 @@
       "source": "ember",
       "series": "Hungary",
       "first_date": "2015-01-01",
-      "last_date": "2026-12-20",
-      "n_observations": 4365
+      "last_date": "2026-12-21",
+      "n_observations": 4366
     },
     {
       "id": "NL_POWER",
@@ -852,8 +852,8 @@
       "source": "ember",
       "series": "Netherlands",
       "first_date": "2015-01-01",
-      "last_date": "2026-12-20",
-      "n_observations": 4365
+      "last_date": "2026-12-21",
+      "n_observations": 4366
     },
     {
       "id": "GB_POWER",
@@ -866,8 +866,8 @@
       "source": "ember",
       "series": "United Kingdom",
       "first_date": "2016-06-30",
-      "last_date": "2026-12-17",
-      "n_observations": 3823
+      "last_date": "2026-12-20",
+      "n_observations": 3826
     },
     {
       "id": "PL_WHEAT_SKUP",
@@ -950,8 +950,8 @@
       "source": "yahoo",
       "series": "TTF=F",
       "first_date": "2017-10-23",
-      "last_date": "2026-12-21",
-      "n_observations": 2307
+      "last_date": "2026-12-22",
+      "n_observations": 2308
     },
     {
       "id": "EU_NG_MO",
@@ -1006,8 +1006,8 @@
       "source": "yahoo",
       "series": "KC=F",
       "first_date": "2000-01-03",
-      "last_date": "2026-12-21",
-      "n_observations": 6762
+      "last_date": "2026-12-22",
+      "n_observations": 6763
     },
     {
       "id": "COCOA",
@@ -1020,8 +1020,8 @@
       "source": "yahoo",
       "series": "CC=F",
       "first_date": "2000-01-03",
-      "last_date": "2026-12-21",
-      "n_observations": 6764
+      "last_date": "2026-12-22",
+      "n_observations": 6765
     },
     {
       "id": "SUGAR",
@@ -1034,8 +1034,8 @@
       "source": "yahoo",
       "series": "SB=F",
       "first_date": "2000-03-01",
-      "last_date": "2026-12-21",
-      "n_observations": 6725
+      "last_date": "2026-12-22",
+      "n_observations": 6726
     },
     {
       "id": "COTTON",
@@ -1048,8 +1048,8 @@
       "source": "yahoo",
       "series": "CT=F",
       "first_date": "2000-01-03",
-      "last_date": "2026-12-21",
-      "n_observations": 6764
+      "last_date": "2026-12-22",
+      "n_observations": 6765
     },
     {
       "id": "OJ",
@@ -1062,8 +1062,8 @@
       "source": "yahoo",
       "series": "OJ=F",
       "first_date": "2001-09-17",
-      "last_date": "2026-12-21",
-      "n_observations": 6340
+      "last_date": "2026-12-22",
+      "n_observations": 6341
     },
     {
       "id": "LIVE_CATTLE",
@@ -1076,8 +1076,8 @@
       "source": "yahoo",
       "series": "LE=F",
       "first_date": "2001-03-01",
-      "last_date": "2026-12-21",
-      "n_observations": 6469
+      "last_date": "2026-12-22",
+      "n_observations": 6470
     },
     {
       "id": "LEAN_HOGS",
@@ -1090,8 +1090,8 @@
       "source": "yahoo",
       "series": "HE=F",
       "first_date": "2000-12-15",
-      "last_date": "2026-12-21",
-      "n_observations": 6537
+      "last_date": "2026-12-22",
+      "n_observations": 6538
     }
   ],
   "failed": [
