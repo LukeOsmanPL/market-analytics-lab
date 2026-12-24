@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T14:44:47.253823+00:00",
+  "generated_at": "2026-12-24T23:24:07.825442+00:00",
   "products": [
     {
       "id": "NG",
@@ -726,8 +726,8 @@
       "source": "fred",
       "series": "T10Y2Y",
       "first_date": "1995-01-03",
-      "last_date": "2026-12-23",
-      "n_observations": 8000
+      "last_date": "2026-12-24",
+      "n_observations": 8001
     },
     {
       "id": "PL_POWER",
@@ -1006,8 +1006,8 @@
       "source": "yahoo",
       "series": "KC=F",
       "first_date": "2000-01-03",
-      "last_date": "2026-12-23",
-      "n_observations": 6764
+      "last_date": "2026-12-24",
+      "n_observations": 6765
     },
     {
       "id": "COCOA",
@@ -1034,8 +1034,8 @@
       "source": "yahoo",
       "series": "SB=F",
       "first_date": "2000-03-01",
-      "last_date": "2026-12-23",
-      "n_observations": 6727
+      "last_date": "2026-12-24",
+      "n_observations": 6728
     },
     {
       "id": "COTTON",
@@ -1048,8 +1048,8 @@
       "source": "yahoo",
       "series": "CT=F",
       "first_date": "2000-01-03",
-      "last_date": "2026-12-23",
-      "n_observations": 6766
+      "last_date": "2026-12-24",
+      "n_observations": 6767
     },
     {
       "id": "OJ",
@@ -1062,8 +1062,8 @@
       "source": "yahoo",
       "series": "OJ=F",
       "first_date": "2001-09-17",
-      "last_date": "2026-12-23",
-      "n_observations": 6342
+      "last_date": "2026-12-24",
+      "n_observations": 6343
     },
     {
       "id": "LIVE_CATTLE",
