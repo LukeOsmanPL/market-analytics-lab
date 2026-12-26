@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T14:03:17.283384+00:00",
+  "generated_at": "2026-12-26T22:41:12.835252+00:00",
   "products": [
     {
       "id": "NG",
@@ -600,8 +600,8 @@
       "source": "yahoo",
       "series": "GBPUSD=X",
       "first_date": "2003-12-01",
-      "last_date": "2026-12-25",
-      "n_observations": 6027
+      "last_date": "2026-12-26",
+      "n_observations": 6028
     },
     {
       "id": "FX_USDJPY",
