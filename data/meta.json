@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T23:23:58.230174+00:00",
+  "generated_at": "2026-12-26T14:03:17.283384+00:00",
   "products": [
     {
       "id": "NG",
@@ -362,8 +362,8 @@
       "source": "orlen_scrape",
       "series": "PB95",
       "first_date": "2026-08-08",
-      "last_date": "2026-12-25",
-      "n_observations": 137
+      "last_date": "2026-12-26",
+      "n_observations": 138
     },
     {
       "id": "PL_ORLEN_PB98",
@@ -376,8 +376,8 @@
       "source": "orlen_scrape",
       "series": "PB98",
       "first_date": "2026-08-08",
-      "last_date": "2026-12-25",
-      "n_observations": 133
+      "last_date": "2026-12-26",
+      "n_observations": 134
     },
     {
       "id": "PL_ORLEN_ON",
@@ -390,8 +390,8 @@
       "source": "orlen_scrape",
       "series": "ON",
       "first_date": "2026-08-08",
-      "last_date": "2026-12-25",
-      "n_observations": 123
+      "last_date": "2026-12-26",
+      "n_observations": 124
     },
     {
       "id": "PL_ORLEN_EKOTERM",
@@ -404,8 +404,8 @@
       "source": "orlen_scrape",
       "series": "ON_EKOTERM",
       "first_date": "2026-08-09",
-      "last_date": "2026-12-25",
-      "n_observations": 136
+      "last_date": "2026-12-26",
+      "n_observations": 137
     },
     {
       "id": "FR_PB95_WOB",
@@ -586,8 +586,8 @@
       "source": "yahoo",
       "series": "PLN=X",
       "first_date": "2003-12-01",
-      "last_date": "2026-12-25",
-      "n_observations": 6013
+      "last_date": "2026-12-26",
+      "n_observations": 6014
     },
     {
       "id": "FX_GBPUSD",
@@ -684,8 +684,8 @@
       "source": "yahoo",
       "series": "BTC-USD",
       "first_date": "2014-09-17",
-      "last_date": "2026-12-25",
-      "n_observations": 4483
+      "last_date": "2026-12-26",
+      "n_observations": 4484
     },
     {
       "id": "US10Y",
@@ -740,8 +740,8 @@
       "source": "ember",
       "series": "Poland",
       "first_date": "2015-01-01",
-      "last_date": "2026-12-24",
-      "n_observations": 4376
+      "last_date": "2026-12-25",
+      "n_observations": 4377
     },
     {
       "id": "DE_POWER",
@@ -768,8 +768,8 @@
       "source": "ember",
       "series": "France",
       "first_date": "2015-01-01",
-      "last_date": "2026-12-24",
-      "n_observations": 4375
+      "last_date": "2026-12-25",
+      "n_observations": 4376
     },
     {
       "id": "ES_POWER",
@@ -782,8 +782,8 @@
       "source": "ember",
       "series": "Spain",
       "first_date": "2015-01-01",
-      "last_date": "2026-12-24",
-      "n_observations": 4376
+      "last_date": "2026-12-25",
+      "n_observations": 4377
     },
     {
       "id": "IT_POWER",
@@ -796,8 +796,8 @@
       "source": "ember",
       "series": "Italy",
       "first_date": "2015-01-01",
-      "last_date": "2026-12-24",
-      "n_observations": 4376
+      "last_date": "2026-12-25",
+      "n_observations": 4377
     },
     {
       "id": "CZ_POWER",
@@ -810,8 +810,8 @@
       "source": "ember",
       "series": "Czechia",
       "first_date": "2015-01-01",
-      "last_date": "2026-12-24",
-      "n_observations": 4376
+      "last_date": "2026-12-25",
+      "n_observations": 4377
     },
     {
       "id": "SK_POWER",
@@ -824,8 +824,8 @@
       "source": "ember",
       "series": "Slovakia",
       "first_date": "2015-01-01",
-      "last_date": "2026-12-24",
-      "n_observations": 4369
+      "last_date": "2026-12-25",
+      "n_observations": 4370
     },
     {
       "id": "HU_POWER",
@@ -838,8 +838,8 @@
       "source": "ember",
       "series": "Hungary",
       "first_date": "2015-01-01",
-      "last_date": "2026-12-24",
-      "n_observations": 4369
+      "last_date": "2026-12-25",
+      "n_observations": 4370
     },
     {
       "id": "NL_POWER",
@@ -852,8 +852,8 @@
       "source": "ember",
       "series": "Netherlands",
       "first_date": "2015-01-01",
-      "last_date": "2026-12-24",
-      "n_observations": 4369
+      "last_date": "2026-12-25",
+      "n_observations": 4370
     },
     {
       "id": "GB_POWER",
