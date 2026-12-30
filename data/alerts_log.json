@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T00:53:22.689605+00:00",
+  "updated_at": "2026-12-30T15:23:59.150376+00:00",
   "alerts": [
     {
       "rule_index": 9,
@@ -6312,6 +6312,14 @@
       "message": "COT_WTI_NET z-score=+2.31 🔴 SHORT (|z|>=2.0, 2026-08-04)",
       "note": "COT WTI Money Mgr netto - kontrariański sygnal",
       "at": "2026-12-30T00:53:22.686786+00:00"
+    },
+    {
+      "rule_index": 8,
+      "rule_id": "cot_wti_extreme",
+      "type": "product_zscore",
+      "message": "COT_WTI_NET z-score=+2.31 🔴 SHORT (|z|>=2.0, 2026-08-04)",
+      "note": "COT WTI Money Mgr netto - kontrariański sygnal",
+      "at": "2026-12-30T15:23:59.148083+00:00"
     }
   ]
 }
