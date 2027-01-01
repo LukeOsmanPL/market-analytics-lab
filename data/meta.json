@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T00:10:42.257555+00:00",
+  "generated_at": "2027-01-01T15:41:47.932873+00:00",
   "products": [
     {
       "id": "NG",
@@ -558,8 +558,8 @@
       "source": "yahoo",
       "series": "EURUSD=X",
       "first_date": "2003-12-01",
-      "last_date": "2026-12-31",
-      "n_observations": 6006
+      "last_date": "2027-01-01",
+      "n_observations": 6007
     },
     {
       "id": "FX_EURPLN",
@@ -600,8 +600,8 @@
       "source": "yahoo",
       "series": "GBPUSD=X",
       "first_date": "2003-12-01",
-      "last_date": "2026-12-31",
-      "n_observations": 6033
+      "last_date": "2027-01-01",
+      "n_observations": 6034
     },
     {
       "id": "FX_USDJPY",
@@ -614,8 +614,8 @@
       "source": "yahoo",
       "series": "JPY=X",
       "first_date": "1996-10-30",
-      "last_date": "2026-12-31",
-      "n_observations": 7845
+      "last_date": "2027-01-01",
+      "n_observations": 7846
     },
     {
       "id": "FX_USDCHF",
@@ -628,8 +628,8 @@
       "source": "yahoo",
       "series": "CHF=X",
       "first_date": "2003-09-17",
-      "last_date": "2026-12-31",
-      "n_observations": 6074
+      "last_date": "2027-01-01",
+      "n_observations": 6075
     },
     {
       "id": "DXY",
@@ -1048,8 +1048,8 @@
       "source": "yahoo",
       "series": "CT=F",
       "first_date": "2000-01-03",
-      "last_date": "2026-12-30",
-      "n_observations": 6770
+      "last_date": "2026-12-31",
+      "n_observations": 6771
     },
     {
       "id": "OJ",
